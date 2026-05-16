@@ -1,0 +1,60 @@
+/* ===== Estilos globales muy simples (para que se vea limpio) ===== */
+
+/* Hace que el tamaño incluya borde y padding (más predecible) */
+* {
+  box-sizing: border-box;
+}
+
+/* Estilos base del documento */
+html,
+body {
+  height: 100%;
+}
+
+/* Fuente, color y fondo */
+body {
+  margin: 0; /* Quita el margen por defecto */
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: #0b1220; /* Fondo oscuro */
+  color: #e5e7eb; /* Texto claro */
+}
+
+/* Contenedor principal centrado */
+.container {
+  max-width: 920px; /* Ancho máximo */
+  margin: 0 auto; /* Centra horizontalmente */
+  padding: 24px; /* Espacio interno */
+}
+
+/* Tarjeta sencilla para secciones */
+.card {
+  background: rgba(255, 255, 255, 0.06); /* Fondo translúcido */
+  border: 1px solid rgba(255, 255, 255, 0.12); /* Borde suave */
+  border-radius: 12px; /* Bordes redondeados */
+  padding: 16px; /* Espacio interno */
+}
+
+/* Enlaces */
+a {
+  color: #93c5fd; /* Azul claro */
+  text-decoration: none; /* Sin subrayado */
+}
+
+a:hover {
+  text-decoration: underline; /* Subraya al pasar el mouse */
+}
+
+/* Botones simples */
+button {
+  cursor: pointer; /* Mano al pasar */
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.08);
+  color: inherit;
+  padding: 10px 12px;
+  border-radius: 10px;
+}
+
+button:hover {
+  background: rgba(255, 255, 255, 0.14);
+}
+
